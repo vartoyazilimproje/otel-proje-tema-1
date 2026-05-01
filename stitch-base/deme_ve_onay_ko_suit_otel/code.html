@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+
+<html class="light" lang="tr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Koğ Suit Otel - Rezervasyon &amp; Ödeme</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Noto+Serif:wght@500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-container": "#949395",
+                        "surface-container-low": "#f7f3f2",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-dim": "#ddd9d9",
+                        "tertiary-fixed-dim": "#cdc5c2",
+                        "primary-fixed-dim": "#c8c6c8",
+                        "on-background": "#1c1b1b",
+                        "on-surface-variant": "#46464a",
+                        "secondary-container": "#f0e0cc",
+                        "on-surface": "#1c1b1b",
+                        "primary-fixed": "#e4e2e4",
+                        "tertiary-container": "#2f2b29",
+                        "on-primary": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "on-tertiary": "#ffffff",
+                        "inverse-primary": "#c8c6c8",
+                        "inverse-surface": "#313030",
+                        "on-secondary-fixed-variant": "#4f4537",
+                        "secondary-fixed-dim": "#d3c4b1",
+                        "tertiary": "#1a1715",
+                        "on-primary-fixed-variant": "#474649",
+                        "inverse-on-surface": "#f4f0ef",
+                        "error-container": "#ffdad6",
+                        "on-tertiary-container": "#98928f",
+                        "background": "#fdf8f8",
+                        "on-primary-fixed": "#1b1b1d",
+                        "outline": "#77777b",
+                        "surface-container-high": "#ebe7e7",
+                        "surface": "#fdf8f8",
+                        "on-secondary-fixed": "#221a0e",
+                        "primary-container": "#2c2c2e",
+                        "on-error": "#ffffff",
+                        "surface-container-highest": "#e5e2e1",
+                        "on-secondary-container": "#6e6353",
+                        "surface-tint": "#5f5e60",
+                        "tertiary-fixed": "#e9e1dd",
+                        "secondary": "#675d4d",
+                        "outline-variant": "#c7c6ca",
+                        "primary": "#171819",
+                        "secondary-fixed": "#f0e0cc",
+                        "error": "#ba1a1a",
+                        "surface-container": "#f1edec",
+                        "on-tertiary-fixed-variant": "#4b4643",
+                        "surface-bright": "#fdf8f8",
+                        "on-error-container": "#93000a",
+                        "surface-variant": "#e5e2e1",
+                        "on-tertiary-fixed": "#1e1b19"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "container-max": "1280px",
+                        "margin-mobile": "16px",
+                        "section-gap": "120px",
+                        "gutter": "24px",
+                        "base": "8px",
+                        "margin-desktop": "64px"
+                    },
+                    "fontFamily": {
+                        "h1": ["Noto Serif"],
+                        "body-md": ["Inter"],
+                        "h3": ["Noto Serif"],
+                        "body-lg": ["Inter"],
+                        "h2": ["Noto Serif"],
+                        "label-caps": ["Inter"],
+                        "display-lg": ["Noto Serif"],
+                        "body-sm": ["Inter"]
+                    },
+                    "fontSize": {
+                        "h1": ["36px", { "lineHeight": "1.2", "fontWeight": "500" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "h3": ["22px", { "lineHeight": "1.4", "fontWeight": "500" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "h2": ["28px", { "lineHeight": "1.3", "fontWeight": "500" }],
+                        "label-caps": ["12px", { "lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "600" }],
+                        "display-lg": ["48px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "body-sm": ["14px", { "lineHeight": "1.5", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-background text-on-background antialiased min-h-screen flex flex-col">
+<!-- BookingHeader (Shared Component) -->
+<header class="sticky top-0 w-full z-50 border-b border-zinc-100 dark:border-zinc-900 bg-white dark:bg-zinc-950">
+<div class="flex justify-between items-center px-12 py-4 max-w-screen-2xl mx-auto">
+<div class="text-lg font-black text-zinc-900 dark:text-white font-['Inter'] uppercase tracking-widest">Koğ Suit Otel</div>
+<nav class="hidden md:flex gap-8 items-center">
+<span class="text-zinc-900 dark:text-white font-bold font-['Inter'] text-sm uppercase tracking-widest">Rezervasyon</span>
+</nav>
+<button class="font-['Inter'] text-sm uppercase tracking-widest text-zinc-400 dark:text-zinc-600 hover:text-zinc-600 dark:hover:text-zinc-300 transition-opacity opacity-100 hover:opacity-70">Siteye Dön</button>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop w-full py-16 grid grid-cols-1 lg:grid-cols-12 gap-gutter relative">
+<!-- Booking Form Section -->
+<div class="lg:col-span-8 flex flex-col gap-12">
+<section class="flex flex-col gap-6">
+<h1 class="font-h1 text-h1 text-on-surface">Müşteri Bilgileri</h1>
+<p class="font-body-md text-body-md text-on-surface-variant">Lütfen rezervasyonunuzu tamamlamak için aşağıdaki bilgileri eksiksiz doldurun.</p>
+<form class="grid grid-cols-1 md:grid-cols-2 gap-6 bg-surface-container-lowest p-8 border border-outline-variant/30 rounded-DEFAULT">
+<div class="flex flex-col gap-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant uppercase" for="firstName">Ad</label>
+<input class="font-body-md text-body-md text-on-surface bg-transparent border-0 border-b border-outline-variant focus:ring-0 focus:border-primary px-0 py-2 transition-colors" id="firstName" name="firstName" placeholder="Adınız" type="text"/>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant uppercase" for="lastName">Soyad</label>
+<input class="font-body-md text-body-md text-on-surface bg-transparent border-0 border-b border-outline-variant focus:ring-0 focus:border-primary px-0 py-2 transition-colors" id="lastName" name="lastName" placeholder="Soyadınız" type="text"/>
+</div>
+<div class="flex flex-col gap-2 md:col-span-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant uppercase" for="tcId">TC Kimlik No</label>
+<input class="font-body-md text-body-md text-on-surface bg-transparent border-0 border-b border-outline-variant focus:ring-0 focus:border-primary px-0 py-2 transition-colors" id="tcId" name="tcId" placeholder="11 Haneli TC Kimlik Numarası" type="text"/>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant uppercase" for="phone">Telefon</label>
+<input class="font-body-md text-body-md text-on-surface bg-transparent border-0 border-b border-outline-variant focus:ring-0 focus:border-primary px-0 py-2 transition-colors" id="phone" name="phone" placeholder="+90 5XX XXX XX XX" type="tel"/>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant uppercase" for="email">E-posta</label>
+<input class="font-body-md text-body-md text-on-surface bg-transparent border-0 border-b border-outline-variant focus:ring-0 focus:border-primary px-0 py-2 transition-colors" id="email" name="email" placeholder="ornek@email.com" type="email"/>
+</div>
+</form>
+</section>
+<section class="flex flex-col gap-6 mt-8">
+<h2 class="font-h2 text-h2 text-on-surface">Ödeme Bölümü</h2>
+<div class="bg-surface-container p-8 border border-outline-variant/30 rounded-DEFAULT flex flex-col gap-8">
+<div>
+<h3 class="font-h3 text-h3 text-on-surface mb-2">IBAN ile Ödeme</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Lütfen rezervasyon tutarını aşağıdaki hesaba transfer ediniz. İşleminizin onaylanması için açıklama kısmına referans kodunu yazmayı unutmayınız.</p>
+</div>
+<div class="flex flex-col gap-4 bg-surface-container-lowest p-6 rounded-sm border border-outline-variant/50">
+<div class="flex justify-between items-center border-b border-outline-variant/30 pb-4">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Banka</span>
+<span class="font-body-md text-body-md font-medium text-on-surface">Ziraat Bankası</span>
+</div>
+<div class="flex justify-between items-center border-b border-outline-variant/30 pb-4">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Alıcı Adı</span>
+<span class="font-body-md text-body-md font-medium text-on-surface">Koğ Suit Otel Konaklama Tic. Ltd. Şti.</span>
+</div>
+<div class="flex justify-between items-center border-b border-outline-variant/30 pb-4">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">IBAN</span>
+<div class="flex items-center gap-2">
+<span class="font-body-md text-body-md font-medium text-on-surface tracking-wide">TR12 3456 7890 1234 5678 9012 34</span>
+<button aria-label="IBAN Kopyala" class="text-secondary hover:text-primary transition-colors flex items-center">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">content_copy</span>
+</button>
+</div>
+</div>
+<div class="flex justify-between items-center pt-2">
+<span class="font-label-caps text-label-caps text-secondary uppercase">Referans Kodu</span>
+<div class="flex items-center gap-2">
+<span class="font-body-lg text-body-lg font-bold text-secondary tracking-widest">KOG-8X92M</span>
+<button aria-label="Referans Kodu Kopyala" class="text-secondary hover:text-primary transition-colors flex items-center">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">content_copy</span>
+</button>
+</div>
+</div>
+</div>
+<div class="flex items-start gap-3 bg-tertiary-fixed-dim/20 p-4 rounded-sm border-l-2 border-secondary">
+<span class="material-symbols-outlined text-secondary mt-0.5" style="font-variation-settings: 'FILL' 1;">info</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Ödemeniz hesabımıza geçtikten sonra rezervasyon onayınız belirttiğiniz e-posta adresine gönderilecektir.</p>
+</div>
+</div>
+</section>
+</div>
+<!-- Order Summary Sidebar -->
+<aside class="lg:col-span-4 h-full relative">
+<div class="sticky top-32 flex flex-col gap-6 bg-surface-container-low p-8 border border-outline-variant/30 rounded-DEFAULT shadow-[0_8px_30px_rgb(23,24,25,0.05)]">
+<h3 class="font-h3 text-h3 text-on-surface border-b border-outline-variant/30 pb-4">Rezervasyon Özeti</h3>
+<div class="w-full aspect-[4/3] relative mb-2 rounded-sm overflow-hidden border border-outline-variant/20">
+<img alt="Oda Görseli" class="w-full h-full object-cover" data-alt="A pristine, minimalist luxury hotel room featuring polished concrete floors and large panoramic windows looking out over rugged mountains. The interior uses a serene palette of crisp whites, soft sands, and deep charcoal accents, embodying a refined yet natural aesthetic. Soft, natural daylight floods the space, highlighting a plush, neatly made bed and elegant, understated wooden furniture. The atmosphere is calm, quiet, and sophisticated, perfectly blending modern corporate elegance with a raw, natural setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAikkt8ssjeKYCqKnPs6eiqcVm4BeOdF4dDjemdtJ-SA6KFOsyj99yaZY8EZn8v3XjE5rnC_lGicWEAsjcJlLr_QIu8LlRkLsgSofQGeUvN_w3QCpzuUfPxAAynDTwe7ZfY5v4d4gTahCHM9z7XQLVDF2wTv2O0HpFX4ooUxeW-DyLM23tgi7n56H0t8NP-NbhE-fua4MofSA5Mauml03y-VkviT942seIpuyQOH2d3-rUQDdRfTAIc2ygcZvs8ZXpyMdKMfs02in4"/>
+</div>
+<div class="flex flex-col gap-4">
+<div class="flex justify-between items-start">
+<div>
+<p class="font-body-lg text-body-lg font-semibold text-on-surface">Dağ Manzaralı Süit</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Oda No: 304</p>
+</div>
+<span class="font-label-caps text-label-caps text-secondary bg-secondary-container px-2 py-1 rounded-sm">2 Yetişkin</span>
+</div>
+<div class="flex flex-col gap-2 py-4 border-y border-outline-variant/30">
+<div class="flex justify-between">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Giriş</span>
+<span class="font-body-sm text-body-sm text-on-surface font-medium">12 Ekim 2026, 14:00</span>
+</div>
+<div class="flex justify-between">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Çıkış</span>
+<span class="font-body-sm text-body-sm text-on-surface font-medium">15 Ekim 2026, 11:00</span>
+</div>
+<div class="flex justify-between mt-2 pt-2 border-t border-outline-variant/10">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Süre</span>
+<span class="font-body-sm text-body-sm text-on-surface font-medium">3 Gece</span>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<div class="flex justify-between">
+<span class="font-body-md text-body-md text-on-surface-variant">Konaklama Bedeli</span>
+<span class="font-body-md text-body-md text-on-surface">₺12,500</span>
+</div>
+<div class="flex justify-between">
+<span class="font-body-md text-body-md text-on-surface-variant">Vergiler &amp; Harçlar</span>
+<span class="font-body-md text-body-md text-on-surface">₺1,000</span>
+</div>
+<div class="flex justify-between items-center mt-4 pt-4 border-t border-outline-variant/50">
+<span class="font-h3 text-h3 text-on-surface">Toplam</span>
+<span class="font-h2 text-h2 text-primary font-semibold">₺13,500</span>
+</div>
+</div>
+</div>
+<button class="w-full bg-secondary hover:bg-on-secondary-fixed-variant text-on-secondary font-body-md text-body-md font-medium py-4 px-6 rounded-DEFAULT transition-colors duration-200 mt-4 flex justify-center items-center gap-2">
+                    Rezervasyonu Tamamla
+                    <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">arrow_forward</span>
+</button>
+<div class="flex items-center justify-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">lock</span>
+<span class="font-body-sm text-body-sm text-xs">Kişisel bilgileriniz 256-bit SSL ile şifrelenmektedir.</span>
+</div>
+</div>
+</aside>
+</main>
+<!-- Footer (Shared Component) -->
+<footer class="w-full border-t border-zinc-200 dark:border-zinc-800 mt-32 bg-zinc-50 dark:bg-zinc-900">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12 max-w-7xl mx-auto px-16 py-20">
+<div class="flex flex-col gap-4">
+<span class="font-['Noto_Serif'] text-xl font-semibold text-zinc-900 dark:text-white">Koğ Suit Otel</span>
+<p class="text-zinc-800 dark:text-zinc-200 font-['Inter'] text-sm leading-relaxed">© 2026 Koğ Suit Otel. Varto, Muş. Doğayla iç içe lüks konaklama.</p>
+</div>
+<div class="flex flex-col gap-2">
+<a class="text-zinc-500 dark:text-zinc-400 font-['Inter'] text-sm leading-relaxed underline decoration-zinc-300 dark:decoration-zinc-700 underline-offset-4 transition-all duration-200" href="#">Odalar</a>
+<a class="text-zinc-500 dark:text-zinc-400 font-['Inter'] text-sm leading-relaxed underline decoration-zinc-300 dark:decoration-zinc-700 underline-offset-4 transition-all duration-200" href="#">Hakkımızda</a>
+<a class="text-zinc-500 dark:text-zinc-400 font-['Inter'] text-sm leading-relaxed underline decoration-zinc-300 dark:decoration-zinc-700 underline-offset-4 transition-all duration-200" href="#">Konum</a>
+</div>
+<div class="flex flex-col gap-2">
+<a class="text-zinc-500 dark:text-zinc-400 font-['Inter'] text-sm leading-relaxed underline decoration-zinc-300 dark:decoration-zinc-700 underline-offset-4 transition-all duration-200" href="#">Gizlilik</a>
+<a class="text-zinc-500 dark:text-zinc-400 font-['Inter'] text-sm leading-relaxed underline decoration-zinc-300 dark:decoration-zinc-700 underline-offset-4 transition-all duration-200" href="#">WhatsApp Destek</a>
+</div>
+</div>
+</footer>
+</body></html>

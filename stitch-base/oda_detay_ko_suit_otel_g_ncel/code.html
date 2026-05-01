@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+
+<html lang="tr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Oda Detayı - Koğ Suit Otel</title>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-container": "#949395",
+                        "surface-container-low": "#f7f3f2",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-dim": "#ddd9d9",
+                        "tertiary-fixed-dim": "#cdc5c2",
+                        "primary-fixed-dim": "#c8c6c8",
+                        "on-background": "#1c1b1b",
+                        "on-surface-variant": "#46464a",
+                        "secondary-container": "#f0e0cc",
+                        "on-surface": "#1c1b1b",
+                        "primary-fixed": "#e4e2e4",
+                        "tertiary-container": "#2f2b29",
+                        "on-primary": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "on-tertiary": "#ffffff",
+                        "inverse-primary": "#c8c6c8",
+                        "inverse-surface": "#313030",
+                        "on-secondary-fixed-variant": "#4f4537",
+                        "secondary-fixed-dim": "#d3c4b1",
+                        "tertiary": "#1a1715",
+                        "on-primary-fixed-variant": "#474649",
+                        "inverse-on-surface": "#f4f0ef",
+                        "error-container": "#ffdad6",
+                        "on-tertiary-container": "#98928f",
+                        "background": "#fdf8f8",
+                        "on-primary-fixed": "#1b1b1d",
+                        "outline": "#77777b",
+                        "surface-container-high": "#ebe7e7",
+                        "surface": "#fdf8f8",
+                        "on-secondary-fixed": "#221a0e",
+                        "primary-container": "#2c2c2e",
+                        "on-error": "#ffffff",
+                        "surface-container-highest": "#e5e2e1",
+                        "on-secondary-container": "#6e6353",
+                        "surface-tint": "#5f5e60",
+                        "tertiary-fixed": "#e9e1dd",
+                        "secondary": "#675d4d",
+                        "outline-variant": "#c7c6ca",
+                        "primary": "#171819",
+                        "secondary-fixed": "#f0e0cc",
+                        "error": "#ba1a1a",
+                        "surface-container": "#f1edec",
+                        "on-tertiary-fixed-variant": "#4b4643",
+                        "surface-bright": "#fdf8f8",
+                        "on-error-container": "#93000a",
+                        "surface-variant": "#e5e2e1",
+                        "on-tertiary-fixed": "#1e1b19"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "container-max": "1280px",
+                        "margin-mobile": "16px",
+                        "section-gap": "120px",
+                        "gutter": "24px",
+                        "base": "8px",
+                        "margin-desktop": "64px"
+                    },
+                    "fontFamily": {
+                        "h1": ["Noto Serif"],
+                        "body-md": ["Inter"],
+                        "h3": ["Noto Serif"],
+                        "body-lg": ["Inter"],
+                        "h2": ["Noto Serif"],
+                        "label-caps": ["Inter"],
+                        "display-lg": ["Noto Serif"],
+                        "body-sm": ["Inter"]
+                    },
+                    "fontSize": {
+                        "h1": ["36px", { "lineHeight": "1.2", "fontWeight": "500" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "h3": ["22px", { "lineHeight": "1.4", "fontWeight": "500" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "h2": ["28px", { "lineHeight": "1.3", "fontWeight": "500" }],
+                        "label-caps": ["12px", { "lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "600" }],
+                        "display-lg": ["48px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "body-sm": ["14px", { "lineHeight": "1.5", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-background text-on-background font-body-md text-body-md antialiased selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- TopNavBar (Shared Component) -->
+<header class="fixed top-0 w-full z-50 border-b border-zinc-100 dark:border-zinc-800 bg-white/95 dark:bg-zinc-950/95 backdrop-blur-sm shadow-sm dark:shadow-none">
+<nav class="flex justify-between items-center max-w-7xl mx-auto px-8 h-20">
+<div class="text-2xl font-bold tracking-tighter text-zinc-900 dark:text-white font-['Noto_Serif'] tracking-tight">Koğ Suit Otel</div>
+<ul class="hidden md:flex gap-x-8">
+<!-- Active Navigation: Rooms -->
+<li class="cursor-pointer font-['Noto_Serif'] tracking-tight text-zinc-900 dark:text-white border-b-2 border-zinc-900 dark:border-zinc-100 pb-1 scale-95 active:opacity-80 transition-transform hover:bg-zinc-50 dark:hover:bg-zinc-900 transition-all duration-300">
+                    Odalar
+                </li>
+<li class="cursor-pointer font-['Noto_Serif'] tracking-tight text-zinc-500 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100 transition-colors scale-95 active:opacity-80 transition-transform hover:bg-zinc-50 dark:hover:bg-zinc-900 transition-all duration-300">
+                    İmkanlar
+                </li>
+<li class="cursor-pointer font-['Noto_Serif'] tracking-tight text-zinc-500 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100 transition-colors scale-95 active:opacity-80 transition-transform hover:bg-zinc-50 dark:hover:bg-zinc-900 transition-all duration-300">
+                    Hakkımızda
+                </li>
+<li class="cursor-pointer font-['Noto_Serif'] tracking-tight text-zinc-500 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100 transition-colors scale-95 active:opacity-80 transition-transform hover:bg-zinc-50 dark:hover:bg-zinc-900 transition-all duration-300">
+                    İletişim
+                </li>
+</ul>
+<button class="bg-zinc-900 text-white dark:bg-white dark:text-zinc-900 px-6 py-2 rounded-full font-['Inter'] text-sm font-medium hover:opacity-90 transition-opacity">
+                Ön Rezervasyon
+            </button>
+</nav>
+</header>
+<main class="pt-32 pb-section-gap px-margin-mobile md:px-margin-desktop max-w-[1408px] mx-auto">
+<!-- Breadcrumb -->
+<nav class="flex items-center gap-2 mb-8 text-on-surface-variant font-body-sm text-body-sm">
+<a class="hover:text-primary transition-colors" href="#">Ana Sayfa</a>
+<span class="material-symbols-outlined text-[16px]">chevron_right</span>
+<a class="hover:text-primary transition-colors" href="#">Odalar</a>
+<span class="material-symbols-outlined text-[16px]">chevron_right</span>
+<span class="text-on-surface">Premium Dağ Manzaralı Suit</span>
+</nav>
+<!-- Bento Grid Gallery -->
+<section class="grid grid-cols-1 md:grid-cols-12 gap-base h-auto md:h-[500px] mb-16">
+<div class="md:col-span-8 h-[300px] md:h-full rounded-DEFAULT overflow-hidden relative">
+<img alt="Oda Genel Görünüm" class="w-full h-full object-cover" data-alt="A wide-angle architectural photograph of a luxurious hotel suite bedroom interior. The room features a massive king-sized bed with crisp white linens, dark charcoal stone accents on the walls, and expansive floor-to-ceiling windows offering a breathtaking view of rugged, snow-capped mountains in Varto. The lighting is natural and soft, streaming in from the windows, creating a serene, sophisticated 'rugged refinement' aesthetic. The color palette relies on earthy tones, deep blacks, and pristine whites, embodying a modern, corporate yet peaceful atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDfoZiefLdJL6hRFPArSrnPaptqWASrhhb0Bbjj97_O2JDzrSM9lf-GjVrILDLEWO4oGlCh3cCURC_l-PpLxsY1UGCLO6ZryM2QgW5Sjb5iDUuEw-MJWGDAACAmlCVFjPjET0jGno8RIhcl5b4OtE5R9azkgBoWZMnJfiyXUp04alxtds7Jo1v_1W6eMCIrBliYrCBF3scaLTEsadpf21xp3DuR-mOT-mSqeULa35hCM_i1d0DMfhMDazkVmR5Bx6x2jmFYLU9FPMY"/>
+</div>
+<div class="md:col-span-4 grid grid-cols-2 md:grid-cols-1 md:grid-rows-2 gap-base h-[150px] md:h-full">
+<div class="rounded-DEFAULT overflow-hidden h-full">
+<img alt="Banyo Görünümü" class="w-full h-full object-cover" data-alt="A close-up shot of an elegant, minimalist bathroom in a boutique hotel suite. It features a sleek freestanding soaking tub set against a backdrop of heavily textured, dark gray slate tiles. Ambient, warm light emanates from a hidden source behind a minimalist frameless mirror, casting soft reflections. The design exudes luxury, high-end corporate standard, and a quiet, poised mood, perfectly aligning with a rugged refinement style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC3Ma0g0AtT_8zgfkFzernX1G1KwmojGs3zmhpZQnVG_807MkAxL8rEpFsSuqHwCdd_oLwfwkMUsmviRFK5GueBU5aTBqmwYcjBxX2ZaWAdeUq7il-EufG-cIC4IhppBmFfhha9UJMvDgUD4rUoKBnkKf3ox4A3AwLQTOjPb4GIDK2HM3aYbfRVj_JT4fULaR7wLA8DIacV4gQguNxu2ftX_zujXq6SveQbwkalC1M8Al2H_cpfZtB0yjIf669JuRNa6myNZYt-r80"/>
+</div>
+<div class="rounded-DEFAULT overflow-hidden h-full relative cursor-pointer group">
+<img alt="Oturma Alanı" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="A detailed view of a cozy, refined seating area within a hotel suite. Two tailored, low-profile armchairs in an earthy sand tone sit facing a panoramic window. Between them is a minimalist matte-black side table holding a single artisan ceramic mug. The lighting is bright and high-key, highlighting the generous white space and clean lines of the room. The overall feel is inviting, timeless, and completely devoid of clutter." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdoAmra5DmHY93U5Pr-MuWChXLjXafBn-9mIIE0CjwIc9LgGlDTDuKp1_JiL2wsSToLSoIVAvNPCXJ1za0-p441e5Ds03l51lePQMr8vKDPn-R07YgJHxmtbjk2pHAJ4zh4Es5iy4bY6Kn04_hLBV7dZdt13xWOxhT042lPtRswr-V34f70EQWVnOWP7Xh1O_dWaHevCIlHDCqehfCgfj_jNGmg8EPbzgfWL7-UYjt6lPYl6eYFRXkNMjmVvjV9BVx2qfxVmItvD4"/>
+<div class="absolute inset-0 bg-primary/30 group-hover:bg-primary/40 transition-colors flex items-center justify-center">
+<span class="font-label-caps text-label-caps text-on-primary tracking-widest uppercase flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">grid_view</span> Tüm Fotoğraflar
+                        </span>
+</div>
+</div>
+</div>
+</section>
+<!-- Main Content & Sidebar Layout -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+<!-- Left Column: Details -->
+<div class="lg:col-span-8 flex flex-col gap-12">
+<!-- Title and Quick Info -->
+<div>
+<h1 class="font-h1 text-h1 text-on-surface mb-6">Premium Dağ Manzaralı Suit</h1>
+<div class="flex flex-wrap gap-4 font-body-sm text-body-sm text-on-surface-variant">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[20px]">person</span>
+<span>2 Yetişkin, 1 Çocuk</span>
+</div>
+<div class="w-px h-5 bg-outline-variant"></div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[20px]">square_foot</span>
+<span>65 m² Alan</span>
+</div>
+<div class="w-px h-5 bg-outline-variant"></div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[20px]">bed</span>
+<span>1 Çift Kişilik Büyük Yatak</span>
+</div>
+</div>
+</div>
+<!-- Description -->
+<div>
+<h2 class="font-h3 text-h3 text-on-surface mb-4">Oda Hakkında</h2>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                        Varto'nun eşsiz dağ manzarasına karşı konumlandırılmış Premium Suit odalarımız, doğanın ham güzelliğini modern ve minimalist bir konforla buluşturuyor. Geniş pencerelerden içeri dolan doğal ışık, odanın toprak tonlarındaki renk paletini ve özenle seçilmiş doğal taş detaylarını öne çıkarır. Kalabalıktan uzak, sessiz ve dingin bir atmosfere sahip bu suit, zihninizi dinlendirmek ve bedeninizi yenilemek için özel olarak tasarlandı.
+                    </p>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed mt-4">
+                        Geniş oturma alanı, özel tasarım çalışma masası ve derin küvetli lüks banyosuyla hem iş hem de tatil amaçlı konaklamalarınızda beklentilerinizin ötesinde bir deneyim sunar. Doğal ve rafine konfor felsefemizi her detayında hissedeceğiniz bu alanda, zamansız bir zarafet sizi bekliyor.
+                    </p>
+</div>
+<!-- Amenities -->
+<div class="border-t border-outline-variant pt-12">
+<h2 class="font-h3 text-h3 text-on-surface mb-6">Oda İmkanları</h2>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-y-6 gap-x-4">
+<div class="flex items-center gap-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-outline">wifi</span>
+<span class="font-body-md text-body-md">Yüksek Hızlı Wi-Fi</span>
+</div>
+<div class="flex items-center gap-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-outline">ac_unit</span>
+<span class="font-body-md text-body-md">Merkezi İklimlendirme</span>
+</div>
+<div class="flex items-center gap-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-outline">coffee_maker</span>
+<span class="font-body-md text-body-md">Espresso Makinesi</span>
+</div>
+<div class="flex items-center gap-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-outline">tv</span>
+<span class="font-body-md text-body-md">55" Smart TV</span>
+</div>
+<div class="flex items-center gap-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-outline">lock</span>
+<span class="font-body-md text-body-md">Elektronik Kasa</span>
+</div>
+<div class="flex items-center gap-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-outline">room_service</span>
+<span class="font-body-md text-body-md">24 Saat Oda Servisi</span>
+</div>
+<div class="flex items-center gap-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-outline">checkroom</span>
+<span class="font-body-md text-body-md">Geniş Gardırop</span>
+</div>
+<div class="flex items-center gap-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-outline">dry_cleaning</span>
+<span class="font-body-md text-body-md">Ütü Olanakları</span>
+</div>
+</div>
+</div>
+<!-- Room Number Selection -->
+<div class="border-t border-outline-variant pt-12">
+<div class="flex items-center justify-between mb-6">
+<h2 class="font-h3 text-h3 text-on-surface">Oda Numarası Seçimi</h2>
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-widest bg-secondary-container px-3 py-1 rounded-full">Boş Odalar</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-6">Konaklamak istediğiniz spesifik odayı seçebilirsiniz. Her odanın manzarası ufak farklılıklar gösterebilir.</p>
+<div class="flex gap-4">
+<!-- Option 1 -->
+<label class="cursor-pointer">
+<input checked="" class="peer sr-only" name="room_number" type="radio" value="101"/>
+<div class="px-6 py-4 rounded-DEFAULT border border-outline-variant text-on-surface-variant peer-checked:bg-primary peer-checked:text-on-primary peer-checked:border-primary transition-all flex flex-col items-center">
+<span class="font-h3 text-h3 block mb-1">101</span>
+<span class="font-label-caps text-label-caps uppercase text-[10px]">1. Kat</span>
+</div>
+</label>
+<!-- Option 2 -->
+<label class="cursor-pointer">
+<input class="peer sr-only" name="room_number" type="radio" value="102"/>
+<div class="px-6 py-4 rounded-DEFAULT border border-outline-variant text-on-surface-variant peer-checked:bg-primary peer-checked:text-on-primary peer-checked:border-primary transition-all flex flex-col items-center">
+<span class="font-h3 text-h3 block mb-1">102</span>
+<span class="font-label-caps text-label-caps uppercase text-[10px]">1. Kat</span>
+</div>
+</label>
+<!-- Option 3 -->
+<label class="cursor-pointer">
+<input class="peer sr-only" name="room_number" type="radio" value="105"/>
+<div class="px-6 py-4 rounded-DEFAULT border border-outline-variant text-on-surface-variant peer-checked:bg-primary peer-checked:text-on-primary peer-checked:border-primary transition-all flex flex-col items-center">
+<span class="font-h3 text-h3 block mb-1">105</span>
+<span class="font-label-caps text-label-caps uppercase text-[10px]">2. Kat</span>
+</div>
+</label>
+</div>
+</div>
+</div>
+<!-- Right Column: Sticky Booking Panel -->
+<div class="lg:col-span-4 relative mt-12 lg:mt-0">
+<div class="sticky top-[120px] bg-surface-container-low border border-outline-variant rounded-lg p-8 shadow-[0_20px_40px_-15px_rgba(23,24,25,0.05)]">
+<div class="flex items-end gap-2 mb-6 border-b border-outline-variant pb-6">
+<span class="font-h2 text-h2 text-on-surface">₺4.500</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant pb-1">/ gece</span>
+</div>
+<div class="flex flex-col gap-4 mb-8">
+<div class="flex justify-between items-center bg-surface p-4 rounded-DEFAULT border border-outline-variant/50">
+<div class="flex flex-col">
+<span class="font-label-caps text-label-caps text-on-surface-variant mb-1 uppercase">Giriş - Çıkış</span>
+<span class="font-body-sm text-body-sm text-on-surface">12 Eki 2026 - 15 Eki 2026 (3 Gece)</span>
+</div>
+<span class="material-symbols-outlined text-outline">calendar_today</span>
+</div>
+<div class="flex justify-between items-center bg-surface p-4 rounded-DEFAULT border border-outline-variant/50">
+<div class="flex flex-col">
+<span class="font-label-caps text-label-caps text-on-surface-variant mb-1 uppercase">Misafir</span>
+<span class="font-body-sm text-body-sm text-on-surface">2 Yetişkin</span>
+</div>
+<span class="material-symbols-outlined text-outline">group</span>
+</div>
+</div>
+<div class="flex justify-between items-center mb-8">
+<span class="font-body-lg text-body-lg text-on-surface font-medium">Toplam Tutar</span>
+<span class="font-h3 text-h3 text-on-surface">₺13.500</span>
+</div>
+<button class="w-full bg-primary text-on-primary font-label-caps text-label-caps uppercase tracking-widest py-4 px-6 rounded-DEFAULT hover:bg-on-surface transition-colors flex items-center justify-center gap-2">
+                        Ön Rezervasyon Yap
+                        <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+<p class="font-body-sm text-body-sm text-center text-on-surface-variant mt-4">Henüz ödeme alınmayacaktır.</p>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer (Shared Component) -->
+<footer class="w-full border-t border-zinc-200 dark:border-zinc-800 mt-32 bg-zinc-50 dark:bg-zinc-900 tonal shift with top border flat">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12 max-w-7xl mx-auto px-16 py-20">
+<div class="flex flex-col gap-4">
+<span class="font-['Noto_Serif'] text-xl font-semibold text-zinc-900 dark:text-white">Koğ Suit Otel</span>
+<p class="font-['Inter'] text-sm leading-relaxed text-zinc-500 dark:text-zinc-400 mt-4">
+                    © 2026 Koğ Suit Otel. Varto, Muş. Doğal ve rafine konfor.
+                </p>
+</div>
+<div class="flex flex-col gap-4">
+<ul class="flex flex-col gap-3">
+<li><a class="font-['Inter'] text-sm leading-relaxed text-zinc-500 dark:text-zinc-400 underline decoration-zinc-300 dark:decoration-zinc-700 underline-offset-4 transition-all duration-200" href="#">Odalar</a></li>
+<li><a class="font-['Inter'] text-sm leading-relaxed text-zinc-500 dark:text-zinc-400 underline decoration-zinc-300 dark:decoration-zinc-700 underline-offset-4 transition-all duration-200" href="#">Hakkımızda</a></li>
+<li><a class="font-['Inter'] text-sm leading-relaxed text-zinc-500 dark:text-zinc-400 underline decoration-zinc-300 dark:decoration-zinc-700 underline-offset-4 transition-all duration-200" href="#">Konum</a></li>
+</ul>
+</div>
+<div class="flex flex-col gap-4">
+<ul class="flex flex-col gap-3">
+<li><a class="font-['Inter'] text-sm leading-relaxed text-zinc-500 dark:text-zinc-400 underline decoration-zinc-300 dark:decoration-zinc-700 underline-offset-4 transition-all duration-200" href="#">Gizlilik Politikası</a></li>
+<li><a class="font-['Inter'] text-sm leading-relaxed text-zinc-500 dark:text-zinc-400 underline decoration-zinc-300 dark:decoration-zinc-700 underline-offset-4 transition-all duration-200" href="#">WhatsApp Destek</a></li>
+</ul>
+</div>
+</div>
+</footer>
+</body></html>

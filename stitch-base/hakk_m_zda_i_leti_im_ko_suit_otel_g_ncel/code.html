@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+
+<html class="light" lang="tr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Hakkımızda &amp; İletişim - Koğ Suit Otel</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Noto+Serif:wght@500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined.fill {
+            font-variation-settings: 'FILL' 1;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-container": "#949395",
+                        "surface-container-low": "#f7f3f2",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-dim": "#ddd9d9",
+                        "tertiary-fixed-dim": "#cdc5c2",
+                        "primary-fixed-dim": "#c8c6c8",
+                        "on-background": "#1c1b1b",
+                        "on-surface-variant": "#46464a",
+                        "secondary-container": "#f0e0cc",
+                        "on-surface": "#1c1b1b",
+                        "primary-fixed": "#e4e2e4",
+                        "tertiary-container": "#2f2b29",
+                        "on-primary": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "on-tertiary": "#ffffff",
+                        "inverse-primary": "#c8c6c8",
+                        "inverse-surface": "#313030",
+                        "on-secondary-fixed-variant": "#4f4537",
+                        "secondary-fixed-dim": "#d3c4b1",
+                        "tertiary": "#1a1715",
+                        "on-primary-fixed-variant": "#474649",
+                        "inverse-on-surface": "#f4f0ef",
+                        "error-container": "#ffdad6",
+                        "on-tertiary-container": "#98928f",
+                        "background": "#fdf8f8",
+                        "on-primary-fixed": "#1b1b1d",
+                        "outline": "#77777b",
+                        "surface-container-high": "#ebe7e7",
+                        "surface": "#fdf8f8",
+                        "on-secondary-fixed": "#221a0e",
+                        "primary-container": "#2c2c2e",
+                        "on-error": "#ffffff",
+                        "surface-container-highest": "#e5e2e1",
+                        "on-secondary-container": "#6e6353",
+                        "surface-tint": "#5f5e60",
+                        "tertiary-fixed": "#e9e1dd",
+                        "secondary": "#675d4d",
+                        "outline-variant": "#c7c6ca",
+                        "primary": "#171819",
+                        "secondary-fixed": "#f0e0cc",
+                        "error": "#ba1a1a",
+                        "surface-container": "#f1edec",
+                        "on-tertiary-fixed-variant": "#4b4643",
+                        "surface-bright": "#fdf8f8",
+                        "on-error-container": "#93000a",
+                        "surface-variant": "#e5e2e1",
+                        "on-tertiary-fixed": "#1e1b19"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "container-max": "1280px",
+                        "margin-mobile": "16px",
+                        "section-gap": "120px",
+                        "gutter": "24px",
+                        "base": "8px",
+                        "margin-desktop": "64px"
+                    },
+                    "fontFamily": {
+                        "h1": ["Noto Serif"],
+                        "body-md": ["Inter"],
+                        "h3": ["Noto Serif"],
+                        "body-lg": ["Inter"],
+                        "h2": ["Noto Serif"],
+                        "label-caps": ["Inter"],
+                        "display-lg": ["Noto Serif"],
+                        "body-sm": ["Inter"]
+                    },
+                    "fontSize": {
+                        "h1": ["36px", { "lineHeight": "1.2", "fontWeight": "500" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "h3": ["22px", { "lineHeight": "1.4", "fontWeight": "500" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "h2": ["28px", { "lineHeight": "1.3", "fontWeight": "500" }],
+                        "label-caps": ["12px", { "lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "600" }],
+                        "display-lg": ["48px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "body-sm": ["14px", { "lineHeight": "1.5", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-background text-on-background antialiased selection:bg-secondary-container selection:text-on-secondary-container flex flex-col min-h-screen">
+<!-- TopNavBar (Shared Component) -->
+<header class="bg-white/95 dark:bg-zinc-950/95 backdrop-blur-sm fixed top-0 w-full z-50 border-b border-zinc-100 dark:border-zinc-800 shadow-sm dark:shadow-none">
+<div class="flex justify-between items-center max-w-7xl mx-auto px-8 h-20">
+<div class="text-2xl font-bold tracking-tighter text-zinc-900 dark:text-white font-['Noto_Serif'] tracking-tight">
+                Koğ Suit Otel
+            </div>
+<nav class="hidden md:flex gap-8">
+<a class="font-['Noto_Serif'] tracking-tight text-zinc-500 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100 transition-colors hover:bg-zinc-50 dark:hover:bg-zinc-900 transition-all duration-300 scale-95 active:opacity-80 transition-transform" href="#">Odalar</a>
+<a class="font-['Noto_Serif'] tracking-tight text-zinc-500 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100 transition-colors hover:bg-zinc-50 dark:hover:bg-zinc-900 transition-all duration-300 scale-95 active:opacity-80 transition-transform" href="#">Olanaklar</a>
+<a class="font-['Noto_Serif'] tracking-tight text-zinc-900 dark:text-white border-b-2 border-zinc-900 dark:border-zinc-100 pb-1 hover:bg-zinc-50 dark:hover:bg-zinc-900 transition-all duration-300 scale-95 active:opacity-80 transition-transform" href="#">Hakkımızda</a>
+<a class="font-['Noto_Serif'] tracking-tight text-zinc-500 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100 transition-colors hover:bg-zinc-50 dark:hover:bg-zinc-900 transition-all duration-300 scale-95 active:opacity-80 transition-transform" href="#">İletişim</a>
+</nav>
+<button class="bg-primary text-on-primary font-body-md px-6 py-2 rounded font-['Noto_Serif'] tracking-tight scale-95 active:opacity-80 transition-transform">Hemen Rezervasyon Yap</button>
+</div>
+</header>
+<main class="flex-grow pt-32 pb-section-gap">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop space-y-section-gap">
+<!-- Hero: About Us -->
+<section class="grid grid-cols-1 lg:grid-cols-2 gap-gutter items-center">
+<div class="space-y-6">
+<h1 class="font-display-lg text-display-lg text-on-surface">Hikayemiz &amp; Vizyonumuz</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-prose">
+                        Varto'nun eşsiz doğasının kalbinde, modern konforu ve yöresel zarafeti bir araya getiren Koğ Suit Otel, misafirlerine sadece bir konaklama değil, unutulmaz bir deneyim sunmak için tasarlandı. "Rugged Refinement" (Engebeli Zarafet) felsefemizle, dağların vahşi güzelliğini lüks bir sığınakla buluşturuyoruz.
+                    </p>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-prose">
+                        Amacımız, misafirlerimize evlerindeki huzuru aratmayacak, dingin ve özenli bir atmosfer sunmak. Kalabalıktan uzak, doğayla iç içe ama tüm modern olanaklara sahip bir kaçış noktası yaratmak en büyük vizyonumuzdur.
+                    </p>
+</div>
+<div class="aspect-[4/3] rounded overflow-hidden shadow-sm border border-outline-variant/30">
+<img alt="Hotel Architecture" class="w-full h-full object-cover" data-alt="A stunning architectural photograph of a modern boutique hotel exterior set against a rugged, mountainous landscape. The building features clean lines, large glass windows, and natural stone textures that blend seamlessly with the environment. The lighting is soft and golden, suggesting late afternoon, creating a serene and premium atmosphere consistent with a minimalist luxury aesthetic. Deep charcoal accents contrast with warm sand and light gray tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCYsoFr8EDxcZz8hhkzUOpQ-jgJTQzvyA2rQUQIcr2iwWFzmh-kVXb_J3DyAThULfnK_MEJ3RjqxxaKo7V5_u0MIXFKePfj2QHFx3qftWOWmHeXGYyb0KBPM2mOqPj81-c8MnV-Oqs5lmT6iN-f6h7c2SDCP7d1LsW0X4yK0zRGIfXYbkVAFt26aRDdTuwlNP-nqcYZFr96a8E2l0LjNlS_2Jkt7gDzx00fAB7dMRsJy6VwkoECjHPCuZnvoz8NUDcPQvTWeCYhR_o"/>
+</div>
+</section>
+<!-- Contact & Map -->
+<section class="grid grid-cols-1 lg:grid-cols-3 gap-gutter">
+<!-- Contact Info Cards -->
+<div class="lg:col-span-1 flex flex-col gap-base">
+<div class="bg-surface-container-low p-8 rounded border border-outline-variant/20 flex flex-col items-center text-center space-y-4">
+<span class="material-symbols-outlined text-4xl text-primary" data-icon="location_on">location_on</span>
+<h3 class="font-h3 text-h3 text-on-surface">Adres</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Varto, Muş<br/>Türkiye</p>
+</div>
+<div class="bg-surface-container-low p-8 rounded border border-outline-variant/20 flex flex-col items-center text-center space-y-4">
+<span class="material-symbols-outlined text-4xl text-primary" data-icon="call">call</span>
+<h3 class="font-h3 text-h3 text-on-surface">Telefon</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">+90 555 123 45 67</p>
+</div>
+<div class="bg-surface-container-low p-8 rounded border border-outline-variant/20 flex flex-col items-center text-center space-y-4">
+<span class="material-symbols-outlined text-4xl text-primary" data-icon="mail">mail</span>
+<h3 class="font-h3 text-h3 text-on-surface">E-posta</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">info@kogsuitotel.com</p>
+</div>
+</div>
+<!-- Map & CTA -->
+<div class="lg:col-span-2 space-y-base flex flex-col">
+<div class="flex-grow rounded overflow-hidden border border-outline-variant/30 min-h-[400px] relative">
+<!-- Placeholder for Google Map, using an image as stand-in -->
+<img alt="Map Location" class="w-full h-full object-cover absolute inset-0" data-alt="A high-altitude, minimalist topographical map view of a mountainous region, styled in a clean, sophisticated light-mode color palette. The map features subtle contour lines, light gray roads, and a singular, elegant charcoal pin marking a specific location. The overall mood is precise, modern, and uncluttered, lacking heavy textures or bright colors, aligning with a premium corporate aesthetic." data-location="Varto" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB97FtGTLkTcyZcKD6qFCz8O0n0F1TNITMPTwVsvc29Qk3bG_FYaY-A_EBAmidueK2255SfJWCDc5PWUJB2joXvQA_CFWKnwq1zCT6k50DQcLe32tfDDhLX-Nq6x6EFfRySiF4XVjSPwYzwBgdrBAmFYQm-ejE6vpEOyEWveaxqSj_FOC6ExquUQov0C4pjQQp9Qi6jELLHzWHGYMphEDNYlvHPKjvVxaQ_oH_ql8Ok4_oIeoSecs1Itsv_4fuhaiyP1S3LYt1RINY"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface/80 to-transparent flex items-end p-6">
+<span class="font-h3 text-h3 text-on-surface">Varto Konumumuz</span>
+</div>
+</div>
+<a class="w-full bg-[#25D366] text-white py-6 rounded flex items-center justify-center gap-4 hover:bg-[#1EBE5D] transition-colors shadow-sm" href="#">
+<svg class="bi bi-whatsapp" fill="currentColor" height="32" viewbox="0 0 16 16" width="32" xmlns="http://www.w3.org/2000/svg">
+<path d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.005-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232"></path>
+</svg>
+<span class="font-h3 text-h3">WhatsApp ile Bize Ulaşın</span>
+</a>
+</div>
+</section>
+<!-- FAQ -->
+<section class="max-w-3xl mx-auto space-y-8">
+<div class="text-center space-y-2">
+<h2 class="font-h2 text-h2 text-on-surface">Sıkça Sorulan Sorular</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Konaklamanız hakkında merak ettikleriniz.</p>
+</div>
+<div class="space-y-4">
+<details class="group bg-surface-container-low rounded border border-outline-variant/20 [&amp;_summary::-webkit-details-marker]:hidden">
+<summary class="flex items-center justify-between p-6 cursor-pointer font-h3 text-body-lg text-on-surface">
+                            Otele evcil hayvan kabul ediliyor mu?
+                            <span class="material-symbols-outlined transition duration-300 group-open:-rotate-180" data-icon="expand_more">expand_more</span>
+</summary>
+<div class="px-6 pb-6 text-on-surface-variant font-body-md text-body-md">
+                            Tesisimizin sakin ve temiz yapısını korumak amacıyla maalesef evcil hayvan kabul edememekteyiz. Anlayışınız için teşekkür ederiz.
+                        </div>
+</details>
+<details class="group bg-surface-container-low rounded border border-outline-variant/20 [&amp;_summary::-webkit-details-marker]:hidden">
+<summary class="flex items-center justify-between p-6 cursor-pointer font-h3 text-body-lg text-on-surface">
+                            Giriş ve çıkış saatleri nelerdir?
+                            <span class="material-symbols-outlined transition duration-300 group-open:-rotate-180" data-icon="expand_more">expand_more</span>
+</summary>
+<div class="px-6 pb-6 text-on-surface-variant font-body-md text-body-md">
+                            Odalarımıza giriş (Check-in) saati 14:00, çıkış (Check-out) saati ise 12:00'dir. Erken giriş veya geç çıkış taleplerinizi müsaitlik durumuna göre değerlendirebiliriz.
+                        </div>
+</details>
+<details class="group bg-surface-container-low rounded border border-outline-variant/20 [&amp;_summary::-webkit-details-marker]:hidden">
+<summary class="flex items-center justify-between p-6 cursor-pointer font-h3 text-body-lg text-on-surface">
+                            Havalimanı transfer hizmetiniz var mı?
+                            <span class="material-symbols-outlined transition duration-300 group-open:-rotate-180" data-icon="expand_more">expand_more</span>
+</summary>
+<div class="px-6 pb-6 text-on-surface-variant font-body-md text-body-md">
+                            Evet, Muş Havalimanı'ndan VIP transfer hizmetimiz mevcuttur. Lütfen rezervasyonunuz sırasında veya varışınızdan 24 saat önce resepsiyon ile iletişime geçiniz.
+                        </div>
+</details>
+</div>
+</section>
+</div>
+</main>
+<!-- Footer (Shared Component) -->
+<footer class="w-full border-t border-zinc-200 dark:border-zinc-800 mt-32 bg-zinc-50 dark:bg-zinc-900 text-zinc-800 dark:text-zinc-200 font-['Inter'] text-sm leading-relaxed">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12 max-w-7xl mx-auto px-16 py-20">
+<div>
+<div class="font-['Noto_Serif'] text-xl font-semibold text-zinc-900 dark:text-white mb-4">
+                    Koğ Suit Otel
+                </div>
+<p class="text-zinc-500 dark:text-zinc-400">© 2026 Koğ Suit Otel. Varto, Muş. Rugged Refinement felsefesiyle.</p>
+</div>
+<div class="flex flex-col gap-2">
+<a class="text-zinc-500 dark:text-zinc-400 underline decoration-zinc-300 dark:decoration-zinc-700 underline-offset-4 transition-all duration-200" href="#">Odalar</a>
+<a class="text-zinc-900 dark:text-white font-medium underline decoration-zinc-300 dark:decoration-zinc-700 underline-offset-4 transition-all duration-200" href="#">Hakkımızda</a>
+<a class="text-zinc-500 dark:text-zinc-400 underline decoration-zinc-300 dark:decoration-zinc-700 underline-offset-4 transition-all duration-200" href="#">Konum</a>
+<a class="text-zinc-500 dark:text-zinc-400 underline decoration-zinc-300 dark:decoration-zinc-700 underline-offset-4 transition-all duration-200" href="#">Gizlilik Politikası</a>
+</div>
+<div class="flex flex-col gap-2">
+<a class="text-zinc-500 dark:text-zinc-400 underline decoration-zinc-300 dark:decoration-zinc-700 underline-offset-4 transition-all duration-200" href="#">WhatsApp Destek</a>
+</div>
+</div>
+</footer>
+</body></html>
